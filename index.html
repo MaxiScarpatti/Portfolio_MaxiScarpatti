@@ -3,123 +3,282 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Maximiliano Scarpatti - Portfolio</title>
+  <title>Maximiliano Scarpatti | Desarrollador Full Stack Junior</title>
+  <meta name="description" content="Portfolio de Maximiliano Scarpatti: desarrollador full stack junior (Angular, Django REST, Python) en busca de su primera oportunidad remota." />
+  <meta name="author" content="Maximiliano Scarpatti" />
+  <meta property="og:title" content="Maximiliano Scarpatti | Desarrollador Full Stack Junior" />
+  <meta property="og:description" content="Angular, Django REST, Python y trabajo en equipo con Scrum. Mirá mis proyectos." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="logo_recorte.jpg" />
+  <meta name="theme-color" content="#0f1117" />
+  <link rel="icon" href="logo_recorte.jpg" />
   <link rel="stylesheet" href="styles.css" />
-  <!-- Font Awesome para íconos -->
-<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
- <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-    integrity="sha512-..."
-    crossorigin="anonymous"
-    referrerpolicy="no-referrer"
-  />
+  <script>
+    /* Aplica el tema guardado antes de pintar, para evitar el "parpadeo" */
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved) document.documentElement.setAttribute("data-theme", saved);
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
-  <header>
-   <nav>
-  <div class="nav-left">
-      <img src="logo_recorte.jpg" alt="Logo Maxi Scarpatti" class="logo" />
-    </div>
-  <div class="nav-right">
-    <a href="#about">Sobre mí</a>
-    <a href="#projects">Proyectos</a>
-    <a href="#contact">Contacto</a>
-    <button id="toggleTheme" aria-label="Cambiar tema">
-      🌓
-    </button>
-  </div>
-</nav>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
 
+  <header class="site-header">
+    <nav class="nav" aria-label="Principal">
+      <a href="#inicio" class="nav-logo" aria-label="Ir al inicio">
+        <img src="logo_recorte.jpg" alt="Logo de Maxi Scarpatti" width="120" height="44" />
+      </a>
+      <div class="nav-links">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#skills">Skills</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#trayectoria">Trayectoria</a>
+        <a href="#contacto">Contacto</a>
+        <button id="toggleTheme" type="button" aria-label="Cambiar entre tema claro y oscuro">
+          <span aria-hidden="true">🌓</span>
+        </button>
+      </div>
+    </nav>
   </header>
 
-  <main>
-    <section class="intro">
-      <h1>Hola, soy <span class="highlight">Maxi</span>.</h1>
-      <p class="subtitle">Desarrollo sitios web y apps accesibles y modernas.</p>
-      <p class="description">
-        Soy estudiante de 2do año de la Tecnicatura en Desarrollo de Software en el ISPC. Con experiencia en HTML, CSS,
-        JavaScript, Angular y React.
-        Me apasiona crear interfaces limpias, responsivas y accesibles.
+  <main id="main">
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <p class="eyebrow">Desarrollador Full Stack Junior · Remoto</p>
+      <h1>Hola, soy <span class="highlight">Maxi</span>.<br />Construyo aplicaciones web de punta a punta.</h1>
+      <p class="lead">
+        Trabajo con <strong>Angular</strong> en el frontend y <strong>Django REST</strong> en el backend.
+        Estudio Desarrollo de Software en el ISPC y ya participé en proyectos en equipo con Scrum,
+        Git y entregas por sprint.
       </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+        <a class="btn btn-ghost" href="#contacto">Contactarme</a>
+      </div>
+      <ul class="hero-links" aria-label="Enlaces rápidos">
+        <li>
+          <a href="https://github.com/MaxiScarpatti" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/maximiliano-scarpatti/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </li>
+        <li>
+          <a href="mailto:maxi.scarpatti@gmail.com">maxi.scarpatti@gmail.com</a>
+        </li>
+      </ul>
     </section>
 
-    <section id="projects" class="projects">
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section about">
+      <div class="about-photo">
+        <img src="max2.jpg" alt="Foto de Maximiliano Scarpatti" width="300" height="300" loading="lazy" />
+      </div>
+      <div class="about-text">
+        <h2>Sobre mí</h2>
+        <p>
+          Soy de Embalse, Córdoba (Argentina) y estoy cursando el último tramo de la
+          <strong>Tecnicatura Superior en Desarrollo de Software</strong> en el ISPC.
+        </p>
+        <p>
+          Además, trabajo en soporte IT en la Central Nuclear Embalse, en entornos de dominio y Microsoft 365.
+          Eso me da algo que en un junior se valora mucho: trato con usuarios reales, paciencia para
+          diagnosticar problemas y responsabilidad en entornos donde las cosas tienen que funcionar.
+        </p>
+        <p>
+          En los proyectos en equipo me toca tanto programar como coordinar: fui
+          <strong>PM / Scrum Master</strong> de un equipo estudiantil y aprendí a trabajar con sprints,
+          retrospectivas y pull requests. Busco mi primera posición como desarrollador
+          <strong>full stack o frontend</strong>, en modalidad remota.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Frontend</h3>
+          <ul class="tags">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Angular</li>
+            <li>TypeScript</li>
+            <li>React</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Backend <small>(proyectos académicos)</small></h3>
+          <ul class="tags">
+            <li>Python</li>
+            <li>Django</li>
+            <li>Django REST Framework</li>
+            <li>JWT</li>
+            <li>MongoDB</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Herramientas y metodología</h3>
+          <ul class="tags">
+            <li>Git / GitHub</li>
+            <li>Pull requests</li>
+            <li>Scrum</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section">
       <h2>Proyectos destacados</h2>
       <div class="project-grid">
-  <div class="project-card">
-    <h3>Gestor de Inventario</h3>
-    <p>Aplicación en desarrollo CRUD para gestionar stock interno, con enfoque modular y reutilizable.</p>
-    <ul class="tech-list">
-      <li><i class="fab fa-html5"></i> HTML</li>
-      <li><i class="fab fa-css3-alt"></i> CSS</li>
-      <li><i class="fab fa-angular"></i> Angular</li>
-    </ul>
-    <a href="https://github.com/MaxiScarpatti/gestor-inventario" target="_blank">
-      <i class="fab fa-github"></i> Ver en GitHub
-    </a>
-  </div>
-  <div class="project-card">
-    <h3>App ARGBROKER</h3>
-    <p>Aplicación de consola para gestionar un portafolio de inversiones. Permite crear cuentas de inversores, iniciar sesión y operar con activos de forma segura.</p>
-    <ul class="tech-list">
-      <li><i class="fab fa-python"></i> Python</li>
-      <li><i class="fab fa-git-alt"></i> Git</li>
-    </ul>
-    <a href="https://github.com/ISPC-Vanguard-Systems/ARG_Broker_Proyecto" target="_blank">
-      <i class="fab fa-github"></i> Ver en GitHub
-    </a>
-  </div>
 
-  <div class="project-card">
-    <h3>Sitio Federación Cordobesa de Motociclismo</h3>
-    <p>Rediseño completo del sitio para pilotos y fanáticos. Mejora la navegación, el rendimiento y la compatibilidad móvil.</p>
-    <ul class="tech-list">
-      <li><i class="fab fa-html5"></i> HTML</li>
-      <li><i class="fab fa-css3-alt"></i> CSS</li>
-      <li><i class="fab fa-react"></i> React</li>
-    </ul>
-    <a href="https://github.com/MaxiScarpatti/FCM-Web" target="_blank">
-      <i class="fab fa-github"></i> Ver en GitHub
-    </a>
-  </div>
+        <article class="project-card featured">
+          <span class="badge">Proyecto principal</span>
+          <h3>PROA Conecta</h3>
+          <p class="role">PM / Scrum Master y desarrollador · equipo "Los Desprogramadores"</p>
+          <p>
+            Plataforma de gestión académica con roles de docente y estudiante: materias, unidades,
+            actividades, entregas y calificaciones, más un dashboard de administración.
+          </p>
+          <ul class="bullets">
+            <li>Frontend en Angular con rutas protegidas por rol (guards).</li>
+            <li>API REST con Django y autenticación JWT.</li>
+            <li>Trabajo por sprints con retrospectivas y flujo de pull requests.</li>
+          </ul>
+          <ul class="tags">
+            <li>Angular</li>
+            <li>Django REST</li>
+            <li>MongoDB</li>
+            <li>Scrum</li>
+          </ul>
+          <!-- TODO: agregá acá el link al repo o a la demo cuando esté disponible:
+          <a class="project-link" href="https://github.com/..." target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+          -->
+        </article>
 
-  <div class="project-card">
-    <h3>App GalaRentals</h3>
-    <p>Desarrollada en equipo en el Bootcamp Devs de Santex. Aplicación para gestionar el alquiler de muebles para eventos.</p>
-    <ul class="tech-list">
-      <li><i class="fab fa-html5"></i> HTML</li>
-      <li><i class="fab fa-css3-alt"></i> CSS</li>
-      <li><i class="fab fa-js"></i> JavaScript</li>
-      <li><i class="fab fa-angular"></i> Angular</li>
-    </ul>
-    <a href="https://github.com/xacademy2023/alquiler-muebles" target="_blank">
-      <i class="fab fa-github"></i> Ver en GitHub
-    </a>
-  </div>
-</div>
+        <article class="project-card">
+          <h3>GalaRentals</h3>
+          <p class="role">Desarrollo en equipo · Bootcamp Devs de Santex</p>
+          <p>Aplicación para gestionar el alquiler de muebles para eventos.</p>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Angular</li>
+          </ul>
+          <a class="project-link" href="https://github.com/xacademy2023/alquiler-muebles" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+        </article>
 
+        <article class="project-card">
+          <h3>Sitio Federación Cordobesa de Motociclismo</h3>
+          <p class="role">Rediseño de sitio web</p>
+          <p>Rediseño del sitio para pilotos y fanáticos, con foco en navegación y compatibilidad móvil.</p>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>React</li>
+          </ul>
+          <a class="project-link" href="https://github.com/MaxiScarpatti/FCM-Web" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Gestor de Inventario</h3>
+          <p class="role">En desarrollo</p>
+          <p>Aplicación CRUD para gestionar stock interno, con enfoque modular y reutilizable.</p>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Angular</li>
+          </ul>
+          <a class="project-link" href="https://github.com/MaxiScarpatti/gestor-inventario" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+        </article>
+
+        <article class="project-card">
+          <h3>ARGBROKER</h3>
+          <p class="role">Proyecto académico en equipo</p>
+          <p>
+            Aplicación de consola para gestionar un portafolio de inversiones: alta de inversores,
+            inicio de sesión y operaciones con activos.
+          </p>
+          <ul class="tags">
+            <li>Python</li>
+            <li>Git</li>
+          </ul>
+          <a class="project-link" href="https://github.com/ISPC-Vanguard-Systems/ARG_Broker_Proyecto" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+        </article>
+
+      </div>
     </section>
 
-    <section id="contact" class="contact">
-  <h2>Contacto</h2>
-  <p>Podés escribirme a <a href="mailto:maxi.scarpatti@gmail.com">maxi.scarpatti@gmail.com</a></p>
-  <div class="social-icons">
-    <a href="https://github.com/MaxiScarpatti" target="_blank"><i class="fab fa-github"></i></a>
-    <a href="https://www.linkedin.com/in/maximiliano-scarpatti/" target="_blank"><i class="fab fa-linkedin"></i></a>
-  </div>
-</section>
+    <!-- TRAYECTORIA -->
+    <section id="trayectoria" class="section">
+      <h2>Trayectoria</h2>
+      <ol class="timeline">
+        <li>
+          <h3>Tecnicatura Superior en Desarrollo de Software</h3>
+          <p class="meta">ISPC · Córdoba · en curso</p>
+          <p>Programación, bases de datos, desarrollo full stack, inteligencia artificial y práctica profesionalizante.</p>
+        </li>
+        <li>
+          <h3>Soporte IT</h3>
+          <p class="meta">Central Nuclear Embalse · actualidad</p>
+          <p>Atención a usuarios en entornos de dominio, Microsoft 365 y herramientas Autodesk.</p>
+        </li>
+        <li>
+          <h3>Bootcamp Igrowker</h3>
+          <p class="meta">Verano 2026</p>
+          <p>Trabajo intensivo en equipo con requerimientos claros, enfocado en frontend.</p>
+        </li>
+        <li>
+          <h3>Bootcamp Devs de Santex</h3>
+          <p class="meta">Desarrollo de GalaRentals</p>
+          <p>Aplicación web desarrollada en equipo con Angular.</p>
+        </li>
+      </ol>
+    </section>
 
+    <!-- CONTACTO -->
+    <section id="contacto" class="section contact">
+      <h2>¿Hablamos?</h2>
+      <p>
+        Estoy buscando mi primera oportunidad como desarrollador full stack o frontend, en modalidad remota.
+        Escribime y te respondo a la brevedad.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:maxi.scarpatti@gmail.com">Enviar un email</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/maximiliano-scarpatti/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/MaxiScarpatti" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2025 MS</p>
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Maximiliano Scarpatti</p>
   </footer>
+
   <script>
-  const toggleBtn = document.getElementById("toggleTheme");
-  toggleBtn.addEventListener("click", () => {
-    document.body.classList.toggle("light");
-  });
-</script>
+    var root = document.documentElement;
+    var toggleBtn = document.getElementById("toggleTheme");
+
+    function currentTheme() {
+      var explicit = root.getAttribute("data-theme");
+      if (explicit) return explicit;
+      return window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    }
+
+    toggleBtn.addEventListener("click", function () {
+      var next = currentTheme() === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
